@@ -1,20 +1,20 @@
 {
-  "name": "javaproperties",
-  "package": "javaproperties",
-  "version": "1.0.0",
-  "title": "مكتبة javaproperties — مكتبة javaproperties للغة APL للغة APL",
-  "description": "مكتبة javaproperties للغة APL. كلمات عربية للغة APL تلف حزمة javaproperties.",
-  "entry": "javaproperties_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "javaproperties"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "javaproperties"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-javaproperties"
+ "name": "javaproperties",
+ "package": "javaproperties",
+ "version": "1.0.0",
+ "title": "مكتبة javaproperties للغة APL",
+ "description": "مكتبة javaproperties للغة APL. كلمات عربية للغة APL تلف حزمة javaproperties.",
+ "entry": "javaproperties_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "javaproperties"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "javaproperties"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-javaproperties"
 }
