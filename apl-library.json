@@ -3,7 +3,7 @@
  "package": "javaproperties",
  "version": "1.0.0",
  "title": "مكتبة javaproperties للغة APL",
- "description": "مكتبة javaproperties للغة APL. كلمات عربية للغة APL تلف حزمة javaproperties.",
+ "description": "قراءة ملفات .properties في Java وكتابتها بأسماء عربية: تحميل الملفات ونسخها.",
  "entry": "javaproperties_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
